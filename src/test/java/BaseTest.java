@@ -40,9 +40,14 @@ public class BaseTest {
 //        {
 //            System.out.println("wrong");
 //        }
-        //driver.findElements(By.tagName("a"));
-      List<WebElement> links= driver.findElements(By.tagName("a"));
-           System.out.println("size :"+ links.size());
+        //
+        //  driver.findElements(By.tagName("a"));
+//      List<WebElement> links= driver.findElements(By.tagName("a"));
+//           System.out.println("size :"+ links.size());
+       // -----------------------------------------------------------------------------------------
+//session 2
+        driver.findElement(input).click();;
+        driver.findElement(By.cssSelector("#content > div > div > div > input[type=number]")).sendKeys("1");
 
 
 
